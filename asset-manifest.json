@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/yiayiafriends/static/css/main.c2f03a0f.css",
+    "main.js": "/yiayiafriends/static/js/main.be63615d.js",
+    "static/js/453.1d4a1cc5.chunk.js": "/yiayiafriends/static/js/453.1d4a1cc5.chunk.js",
+    "index.html": "/yiayiafriends/index.html",
+    "main.c2f03a0f.css.map": "/yiayiafriends/static/css/main.c2f03a0f.css.map",
+    "main.be63615d.js.map": "/yiayiafriends/static/js/main.be63615d.js.map",
+    "453.1d4a1cc5.chunk.js.map": "/yiayiafriends/static/js/453.1d4a1cc5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c2f03a0f.css",
+    "static/js/main.be63615d.js"
+  ]
+}
